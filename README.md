@@ -1,4 +1,3 @@
-# Atividade-26-Interface-Grafica
 # Atividade 26 - Interface Gráfica com Tkinter
 
 Este repositório contém os exercícios práticos desenvolvidos para a **Atividade 26**, focada no desenvolvimento de interfaces gráficas (GUI) utilizando a linguagem **Python** e a biblioteca padrão **Tkinter**.
